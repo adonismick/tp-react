@@ -12,14 +12,16 @@ function Compteurs(props) {
         setValue (value - 1) 
     }
   return (
-    <div className="text-3xl font-bold underline ">
+    <>
+    
       <p>valeur:{value}</p>
-      <p> 
+      <div>
        <Bouton libelle={"-"} action={decrement} type="decrement"/> 
        <Bouton libelle={"+"} action={increment} type="increment"/> 
-       </p>
+       </div>
   
-    </div>
+  
+    </>
   )
 }
 

@@ -1,15 +1,16 @@
 
+import { Outlet } from "react-router-dom"
 import Compteurs from "./component/Compteurs"
+import Header from "./component/header/Header"
 
 
 function App() {
 
   return (
-    <div className="container ">
-   <p><Compteurs initial={1}/></p>
-    <p><Compteurs initial={2}/></p>
-     <p><Compteurs initial={3}/></p>
-    </div>
+   <main className="container">
+    <Header/>
+    <Outlet/>
+   </main>
   )
 }
 
